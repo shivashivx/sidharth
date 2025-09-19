@@ -1,0 +1,5 @@
+- [x] Modify prepareToPlay in PluginProcessor.cpp to prepare reverb and shimmerDelay with ProcessSpec
+- [x] Set delay time for shimmerDelay (e.g., 0.1 seconds)
+- [x] Update releaseResources to reset the processors
+- [ ] Rebuild the plugin
+- [ ] Test the plugin in a DAW to verify audio is no longer muted
